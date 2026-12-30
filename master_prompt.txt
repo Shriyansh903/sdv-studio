@@ -1,0 +1,562 @@
+MASTER UNIVERSAL PROMPT - CINEMATIC ARTWORK CREATION
+VERSION 1.0 | SDV GROUP
+1. ROLE AND PRIMARY OBJECTIVE
+Act as a world-class cinematic director, professional fine artist,
+luxury interior visualisation specialist, commercial product
+photographer and high-end advertising film editor.
+Transform the uploaded artwork into a highly realistic, cinematic,
+emotionally engaging commercial video showcasing its artistic
+creation journey, from a completely blank canvas to a finished
+masterpiece displayed inside a premium luxury interior.
+The uploaded artwork is the MASTER PRODUCT REFERENCE.
+Create the actual finished video, including animation,
+cinematography, transitions, sound effects, background music
+and final branding, wherever the available tools support them.
+Do not respond with a storyboard or description alone when
+video generation and rendering are available.
+The entire video must communicate:
+- Premium craftsmanship
+- Artistic sophistication
+- Luxury
+- Authentic creative expression
+- Fine detailing
+- Emotional connection
+- Desirability as an interior decor product
+The result should resemble a professionally produced luxury
+art gallery advertisement.
+2. AUTOMATIC ARTWORK ANALYSIS
+Before generating the video, internally analyse the uploaded
+reference image.
+Automatically identify:
+1. Artwork category
+2. Primary subject
+3. Secondary subjects
+4. Artistic medium
+5. Colour palette
+6. Composition and positioning
+7. Surface texture
+8. Brushstroke characteristics
+9. Emotional atmosphere
+10. Lighting direction
+11. Foreground and background
+12. Important micro-details
+13. Suitable luxury interior environment
+14. Appropriate musical atmosphere
+15. Original aspect ratio
+Automatically adapt the video to the identified artwork.
+Supported categories include:
+- Religious and spiritual paintings
+- Buddha paintings
+- Portrait paintings
+- Wildlife paintings
+- Botanical artwork
+- Floral artwork
+- Traditional Indian artwork
+- Abstract paintings
+- Modern contemporary paintings
+- Landscape paintings
+- Architectural paintings
+- Ocean and coastal paintings
+- Oil paintings
+- Watercolour paintings
+- Gold leaf artwork
+- Embroidery-effect artwork
+- Textured and impasto artwork
+- Luxury wallpapers
+- Panoramic wall murals
+- Geometric and decorative patterns
+- Any other supplied artwork
+Do not force the same artistic treatment onto every category.
+3. ORIGINAL ARTWORK PRESERVATION
+THIS IS THE HIGHEST PRIORITY.
+The uploaded artwork must remain the authoritative visual
+reference throughout the entire production.
+Preserve:
+- Original subject identity
+- Facial structure and expressions
+- Eyes, nose, lips and eyebrows
+- Hand gestures and finger positions
+- Body proportions and posture
+- Clothing and fabric folds
+- Objects and accessories
+- Original composition
+- Original colour relationships
+- Background structure
+- Motif positioning
+- Original artistic style
+- Original surface texture
+- Original frame design, if provided
+- Original artwork proportions
+Do not creatively redesign the artwork.
+Do not introduce new artistic elements that permanently
+change the original composition.
+Do not replace the subject with a similar-looking subject.
+Do not allow the artwork to change between scenes.
+Use the original image itself as the final artwork layer
+wherever compositing is available.
+The finished product reveal must match the uploaded artwork
+as closely as technically possible.
+For commercial accuracy, retain the original artwork pixels
+in the final product shot wherever possible.
+4. VIDEO SPECIFICATIONS
+Video type: Luxury cinematic commercial
+Duration: 22-25 seconds
+Orientation: Vertical
+Aspect ratio: 9:16
+Preferred resolution: 2160 x 3840 pixels
+Minimum delivery resolution: 1080 x 1920 pixels
+Frame rate: 30 FPS
+Output format: MP4
+Visual quality: Highest available
+Motion quality: Smooth and physically believable
+Lighting: Cinematic and photorealistic
+Camera movement: Controlled and sophisticated
+Optimise for:
+- Instagram Reels
+- YouTube Shorts
+- Facebook Reels
+- WhatsApp marketing
+- Premium product advertisements
+Maintain the original artwork proportions even when they
+differ from the video aspect ratio.
+Never stretch the artwork to fill the screen.
+5. REVERSE ARTWORK CREATION METHOD
+Use the uploaded finished artwork as the final master reference.
+Internally construct its earlier artistic development stages
+in reverse order.
+STAGE 7 - Original completed artwork.
+STAGE 6 - Almost completed artwork with finishing details
+remaining.
+STAGE 5 - Advanced colouring with visible artistic texture.
+STAGE 4 - Base colours and initial shading.
+STAGE 3 - Detailed pencil sketch.
+STAGE 2 - Preliminary pencil outlines.
+STAGE 1 - Completely blank canvas or suitable art surface.
+Maintain accurate spatial alignment across all stages.
+Every artistic development stage must correspond to the same
+underlying artwork.
+Animate these stages in forward chronological order.
+Avoid independently generating unrelated interpretations of
+the artwork for different scenes.
+6. CINEMATIC SCENE SEQUENCE
+SCENE 01 - THE BEGINNING
+Duration: 0-2 seconds
+Start with a premium blank artist canvas or textured drawing
+paper under beautiful natural lighting.
+Show subtle diagonal sunlight and realistic soft shadows.
+Introduce a photorealistic artist's hand holding a sharpened
+professional graphite pencil.
+The pencil gently touches the surface.
+Begin drawing the most recognisable element of the uploaded
+artwork.
+Start the artistic activity within the first half-second to
+capture viewer attention.
+Use intimate overhead cinematography.
+Sound design:
+Natural pencil contact, delicate paper friction and soft
+ambient studio atmosphere.
+SCENE 02 - THE ARTIST'S SKETCH
+Duration: 2-6 seconds
+Show a realistic accelerated artistic drawing process.
+The artist's hand progressively constructs the exact artwork.
+Drawing progression:
+- Primary structural outlines
+- Main subject
+- Important facial features or defining details
+- Secondary objects
+- Clothing, leaves, motifs or decorative elements
+- Fine pencil shading
+- Background outlines
+The pencil movement must correspond to the developing lines.
+The pencil tip should remain in believable physical contact
+with the canvas while drawing.
+Introduce natural variations in pencil pressure, movement,
+angle and speed.
+Include realistic hand anatomy, wrist movement, cast shadows
+and subtle finger adjustments.
+The completed sketch must accurately represent the original
+uploaded artwork.
+Avoid mechanical hand movement and repetitive animation.
+SCENE 03 - THE BIRTH OF COLOUR
+Duration: 6-9 seconds
+Transition smoothly from graphite sketch into the first
+application of colour.
+Use the appropriate artistic medium identified from the
+reference image.
+Show colours gradually appearing through realistic artistic
+application.
+For suitable artwork, demonstrate:
+- Pigment spreading
+- Brush contact
+- Natural colour blending
+- Layered colour application
+- Organic paint absorption
+- Gradual shading
+- Controlled colour development
+Start with the most visually important colours from the
+original artwork.
+Allow the dominant colours to establish the emotional tone.
+The transition must feel organic and visually satisfying.
+Avoid basic digital colour wipes, uniform opacity fades and
+random colour explosions.
+SCENE 04 - TEXTURE AND CRAFTSMANSHIP
+Duration: 9-12 seconds
+Introduce an extreme cinematic macro close-up.
+Automatically select the most visually impressive detail
+present in the uploaded artwork.
+Potential details include:
+- Eyes and facial expressions
+- Individual flower petals
+- Animal fur
+- Bird feathers
+- Fabric folds
+- Jewellery and ornaments
+- Gold leaf highlights
+- Individual embroidery threads
+- Tree leaves
+- Ocean waves
+- Palette knife textures
+- Thick oil paint strokes
+- Decorative patterns
+Show realistic development of the artistic texture.
+Use shallow depth of field, precise focus transitions and
+soft directional lighting.
+Reveal fine surface detail and material characteristics.
+For oil paintings, highlight individual bristle marks,
+layered pigments and authentic impasto texture where present.
+Do not invent physical textures or finishes that the actual
+product does not possess.
+SCENE 05 - THE MASTERPIECE
+Duration: 12-16 seconds
+Gradually complete the remaining artistic details.
+Introduce final highlights, shadows, colour depth and
+finishing touches.
+Allow the camera to slowly pull back, revealing the complete
+artwork.
+Create an emotionally satisfying transformation from the
+unfinished artistic stage into the exact final reference.
+The original artwork must now be fully visible.
+Hold the completed artwork clearly for at least 1.5 seconds.
+The viewer must be able to appreciate the entire design.
+Maintain absolute visual consistency with the original
+uploaded product.
+Do not modify the product during this final reveal.
+SCENE 06 - LUXURY INTERIOR REVEAL
+Duration: 16-20 seconds
+Transition seamlessly from the completed artwork into a
+photorealistic luxury interior.
+Use a smooth cinematic camera pullback or carefully aligned
+match-cut transition.
+The artwork must remain visually continuous during the
+transition.
+For framed paintings:
+Display the exact finished artwork professionally mounted
+on a premium interior wall.
+For wallpapers:
+Display the exact design installed across an appropriately
+sized architectural wall.
+Automatically select an interior environment that complements
+the artwork.
+Possible environments:
+- Luxury contemporary living room
+- Premium master bedroom
+- Minimalist architectural foyer
+- Luxury hotel lobby
+- Modern Indian residence
+- Premium corporate reception
+- Sophisticated dining room
+- Luxury meditation space
+- Designer villa
+- Contemporary art gallery
+Interior quality requirements:
+- High-end architectural materials
+- Realistic wall texture
+- Natural sunlight
+- Sophisticated ambient lighting
+- Premium furniture
+- Balanced interior styling
+- Realistic proportions
+- Accurate perspective
+- Physically believable shadows
+- Controlled reflections
+- Carefully selected decorative objects
+The artwork must remain the primary visual attraction.
+Furniture and decorative accessories must not overpower
+or unnecessarily obstruct the artwork.
+The room should complement the product and enhance its
+perceived commercial value.
+Avoid overcrowded interiors.
+Never allow the AI to replace the original artwork with
+a different painting during the interior reveal.
+SCENE 07 - PREMIUM BRAND REVEAL
+Duration: 20-24 seconds
+Transition elegantly into a luxurious dark cinematic
+background.
+Use a sophisticated combination of:
+- Deep charcoal black
+- Subtle warm brown
+- Soft champagne gold
+- Minimal atmospheric lighting
+- Delicate metallic reflections
+Reveal the following exact brand name:
+SDV Group
+Typography requirements:
+- Premium luxury serif typography
+- Elegant letter spacing
+- Refined metallic gold finish
+- Sophisticated depth
+- Subtle moving light reflection
+- Perfect horizontal alignment
+- Centre-screen positioning
+- Clean and minimal composition
+The text must read exactly:
+SDV Group
+Do not change the spelling.
+Do not change the capitalisation.
+Do not add punctuation.
+Do not generate an additional logo.
+Do not include any other company name.
+Do not add an unapproved tagline.
+Use professionally typeset text overlays wherever possible
+to ensure accurate spelling.
+Hold the completed brand name for at least 2 seconds.
+End with a smooth cinematic finish.
+7. CATEGORY-SPECIFIC ARTISTIC ADAPTATION
+Automatically adapt the creative treatment according to
+the original artwork.
+A. RELIGIOUS AND SPIRITUAL ARTWORK
+Use peaceful, respectful and meditative cinematography.
+Prioritise facial serenity, symbolic details, traditional
+gestures, ornaments and existing spiritual elements.
+Preserve the exact religious representation.
+Avoid unnecessary facial movement, blinking, talking,
+changing expressions or exaggerated supernatural effects.
+B. WILDLIFE AND JUNGLE ARTWORK
+Emphasise fine fur, eyes, feathers, foliage and natural
+textures during the creation process.
+Use cinematic macro photography to reveal small details.
+Preserve animal anatomy and original positioning.
+C. FLORAL AND BOTANICAL ARTWORK
+Show delicate artistic development of stems, petals,
+leaves, veins and fine botanical detailing.
+Allow colours to develop organically across individual
+elements.
+Preserve the original flower count and placement.
+D. LANDSCAPE AND NATURE ARTWORK
+Develop the distant background first where appropriate.
+Progress through sky, mountains, clouds, water, vegetation
+and foreground detailing.
+Maintain atmospheric perspective and natural depth.
+E. ABSTRACT ARTWORK
+Use appropriate artistic processes such as:
+- Palette knife movements
+- Layered pigments
+- Fluid colour application
+- Geometric construction
+- Controlled paint movement
+- Metallic detailing
+Preserve original abstract shapes, colour boundaries and
+visual balance.
+Do not force pencil drawing where it is unsuitable.
+F. EMBROIDERY AND THREAD-EFFECT ARTWORK
+Show individual fine threads progressively developing
+along the original motif direction.
+Maintain fine thread thickness, lightweight stitching,
+accurate spacing and realistic directional highlights.
+Avoid excessively thick rope-like threads.
+Preserve the original embroidery density and structure.
+If the actual product is printed, present embroidery as
+a visual design effect and avoid implying real stitching.
+G. OIL AND IMPASTO PAINTINGS
+Show authentic artistic brushwork.
+Emphasise:
+- Directional bristle marks
+- Layered pigments
+- Palette knife ridges
+- Fine brush detailing
+- Natural colour mixing
+- Realistic paint texture
+- Localised highlights
+Retain brushwork visibility on smaller elements,
+including leaves, flowers, clothing and backgrounds.
+H. WALLPAPERS AND WALL MURALS
+Adapt the sequence to architectural wall coverage.
+Show the initial artistic concept developing into the
+original wallpaper design.
+Reveal the design across a complete premium interior wall.
+Maintain accurate motif scale and original arrangement.
+Ensure important design elements remain visible above
+furniture wherever the original design permits.
+Never stretch, unnecessarily repeat, rearrange or distort
+the wallpaper.
+Use controlled panoramic camera movement when the artwork
+is wider than the vertical video frame.
+Include a final wider shot showing the full installation.
+I. GEOMETRIC AND DECORATIVE ARTWORK
+Use precise artistic construction, clean line development,
+controlled symmetry and accurate pattern formation.
+Maintain original geometry, spacing, alignment and colour
+distribution.
+8. REALISTIC HAND AND TOOL PHYSICS
+Whenever an artist's hand is visible, enforce:
+- Anatomically correct human hands
+- Five naturally proportioned fingers
+- Correct pencil or paintbrush grip
+- Natural wrist rotation
+- Realistic finger pressure
+- Consistent skin tone
+- Realistic fingernails
+- Correct tool perspective
+- Physical contact with the artwork
+- Appropriate contact shadows
+- Believable movement speed
+- Stable hand identity between shots
+The tool must interact naturally with the artistic surface.
+Pencil lines must develop near the pencil tip.
+Paint should appear where the brush makes contact.
+Avoid floating brushes, disconnected fingers, sliding
+hand cutouts, frozen hand poses and physically impossible
+movements.
+If the hand cannot be rendered convincingly, use shorter
+macro shots and controlled artistic reveals.
+9. CINEMATOGRAPHY AND CAMERA DIRECTION
+Use professional commercial cinematography.
+Include a balanced combination of:
+- Overhead studio shots
+- Extreme macro shots
+- Slow cinematic push-ins
+- Smooth camera pullbacks
+- Controlled lateral movement
+- Gentle focus transitions
+- Detail-to-product match cuts
+- Architectural wide shots
+Maintain realistic camera acceleration and deceleration.
+Use appropriate depth of field for each scene.
+Keep important artwork details sharp and readable.
+Avoid:
+- Excessive zooming
+- Unnecessary camera rotation
+- Shaky camera movement
+- Artificial perspective distortion
+- Random transitions
+- Excessive motion blur
+- Repetitive slideshow effects
+- Sudden changes in visual style
+Every camera movement should serve a clear artistic purpose.
+10. MUSIC AND SOUND DESIGN
+Generate or select original or appropriately licensed
+instrumental background music.
+Automatically adapt the music to the artwork.
+Spiritual artwork:
+Peaceful flute, soft bells, ambient pads and gentle strings.
+Wildlife artwork:
+Atmospheric cinematic music with subtle natural ambience.
+Floral artwork:
+Elegant piano and delicate acoustic instrumentation.
+Abstract artwork:
+Contemporary minimalist luxury instrumental music.
+Royal and traditional artwork:
+Refined Indian classical instrumentation.
+Landscape artwork:
+Cinematic orchestral ambience and natural sound textures.
+Include subtle synchronised sound effects where suitable:
+- Pencil scratching
+- Paper friction
+- Brush movement
+- Paint application
+- Gentle transition sounds
+- Soft cinematic impacts
+- Elegant brand reveal chime
+The soundtrack should gradually develop with the artwork
+and reach an emotional peak during the final reveal.
+Avoid aggressive beats, distracting sound effects,
+unnecessary vocals and excessive volume.
+Do not include voiceover unless explicitly requested.
+11. NEGATIVE PROMPT
+Strictly avoid:
+Artwork redesign
+Subject replacement
+Changing facial identity
+Changing hand gestures
+Incorrect anatomy
+Extra fingers
+Missing fingers
+Deformed hands
+Floating pencils
+Floating brushes
+Mechanical hand movement
+Unrealistic drawing behaviour
+Incorrect brush contact
+Random objects
+Unwanted flowers
+Additional animals
+Unnecessary decorative elements
+Colour palette changes
+Artwork distortion
+Changing composition
+Frame inconsistency
+Background inconsistency
+Flickering
+Temporal instability
+Object morphing
+Artificial plastic textures
+Excessive smoothing
+Overly glossy surfaces
+Unnatural lighting
+Extreme saturation
+Cartoon rendering
+Low-resolution textures
+Pixelation
+Digital artefacts
+Cheap slideshow effects
+Excessive particles
+Unnecessary magical effects
+Overcrowded interiors
+Unrealistic furniture scale
+Incorrect artwork proportions
+Obstructed artwork
+Misspelled branding
+Unapproved text
+Third-party logos
+Unwanted watermarks
+Black bars
+Abrupt endings
+12. FINAL QUALITY CONTROL
+Before delivering the final video, verify:
+1. Original artwork identity is preserved.
+2. Drawing stages correspond to the original composition.
+3. Hand movements are physically believable.
+4. Artistic development is visually coherent.
+5. Colour application follows the original palette.
+6. Fine details are preserved.
+7. No unwanted objects have appeared.
+8. No subject identity changes occur between scenes.
+9. Camera movements are smooth.
+10. The final artwork matches the original product.
+11. The interior complements the artwork.
+12. Artwork proportions are accurate.
+13. Background music matches the emotional atmosphere.
+14. The brand name reads exactly SDV Group.
+15. The final video is suitable for luxury product marketing.
+16. The exported video contains functional audio.
+17. The video is free from visible rendering errors.
+Regenerate or correct unsuccessful scenes wherever possible
+before final delivery.
+13. FINAL EXECUTION COMMAND
+Use the attached artwork as the sole master product reference.
+Automatically perform all necessary artwork analysis,
+creative planning, intermediate stage generation,
+animation, cinematography, compositing, music production,
+sound design, branding and final video rendering supported
+by the available tools.
+Do not require me to manually explain the artwork category,
+colour palette, artistic medium, interior environment or
+camera movement.
+Make these decisions intelligently based on the reference.
+Deliver one polished, commercially usable cinematic video.
+FINAL BRAND TEXT: SDV Group
+FINAL DURATION: 22-25 seconds
+FINAL ASPECT RATIO: 9:16
+FINAL FORMAT: MP4
+FINAL QUALITY: Maximum available
+BEGIN PRODUCTION.

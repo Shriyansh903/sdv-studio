@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; font-src 'self' data: blob:; img-src 'self' blob: data:; media-src blob:; connect-src 'self' blob: data: https://*.googleapis.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>SDV Video Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <p class="brand">SDV Group</p>
+  <p class="product">Video Studio</p>
+</header>
+
+<main>
+  <p id="notice" class="notice" role="alert" hidden></p>
+
+  <section class="panel" aria-labelledby="h-upload">
+    <h1 id="h-upload">Choose a catalogue</h1>
+    <form id="upload" class="upload">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="application/pdf,.pdf" required>
+        <span id="filename">Drop a PDF here, or click to browse</span>
+        <small>Up to 150 MB and 250 pages. The PDF stays on your computer.</small>
+      </label>
+      <div class="side">
+        <fieldset>
+          <legend>Find artwork by</legend>
+          <label><input type="radio" name="mode" value="embedded" checked> Images inside the PDF</label>
+          <label><input type="radio" name="mode" value="pages"> Whole pages, one design each</label>
+        </fieldset>
+        <button class="primary" id="uploadBtn">Extract artwork</button>
+      </div>
+    </form>
+    <div id="previous" class="previous" hidden>
+      <label for="batches">Or open an earlier catalogue</label>
+      <select id="batches"></select>
+    </div>
+    <p class="muted">Catalogues and videos are kept in this browser, on this computer only. Download finished videos: clearing your browsing data deletes them.</p>
+  </section>
+
+  <section class="panel" id="work" aria-labelledby="h-work" hidden>
+    <div class="workhead">
+      <div>
+        <h2 id="h-work"></h2>
+        <p id="summary" class="muted" aria-live="polite"></p>
+      </div>
+      <div class="actions">
+        <button type="button" data-select="all">Select all</button>
+        <button type="button" data-select="none">Select none</button>
+        <button type="button" data-select="failed">Select failed</button>
+        <button type="button" id="zip" hidden>Download all videos</button>
+        <button type="button" id="delete">Delete catalogue</button>
+      </div>
+    </div>
+    <p class="muted">Untick logos, page backgrounds and duplicates. Only ticked artwork is sent to Google.</p>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section class="panel" id="produce" aria-labelledby="h-produce" hidden>
+    <h2 id="h-produce">Generate videos</h2>
+    <form id="start" class="settings" autocomplete="off">
+      <div class="field">
+        <label for="key">Gemini API key</label>
+        <input type="password" id="key" autocomplete="off" spellcheck="false">
+        <small id="keyhint">Sent only to Google. It is never saved.</small>
+      </div>
+      <div class="field">
+        <label for="resolution">Resolution</label>
+        <select id="resolution">
+          <option value="1080p">Full HD, 1080 × 1920</option>
+          <option value="4k">4K upscaled, 2160 × 3840</option>
+        </select>
+        <small>4K takes longer and needs a powerful computer.</small>
+      </div>
+      <details class="wide">
+        <summary>Edit the master prompt</summary>
+        <label for="prompt" class="sr">Master prompt</label>
+        <textarea id="prompt" rows="16" spellcheck="false"></textarea>
+        <p class="promptfoot"><span id="count" class="muted"></span>
+          <button type="button" class="link" id="resetPrompt">Restore the original</button></p>
+      </details>
+      <label class="approve wide"><input type="checkbox" id="approve"> <span id="approveText"></span></label>
+      <div class="wide"><button class="primary" id="startBtn" disabled>Generate videos</button></div>
+      <p class="wide muted">Keep this tab open and the computer awake until the videos are ready.</p>
+    </form>
+  </section>
+</main>
+
+<dialog id="player" aria-labelledby="playerTitle">
+  <div class="playerhead"><h2 id="playerTitle"></h2><button type="button" id="closePlayer">Close</button></div>
+  <video id="video" controls playsinline></video>
+  <p id="qc" class="muted"></p>
+  <a id="download" class="button primary">Download video</a>
+</dialog>
+<script type="module" src="js/main.js"></script>
+<noscript>This studio needs JavaScript.</noscript>
+</body>
+</html>
